@@ -13,5 +13,5 @@ $\color{#d59a2f}{\textsf{Xelqua 𓏵 Grian ⋮}}$ $\color{#ad3b41}{\textsf{17 y.
 
 $\color{#7c2858}{\textsf{ⓘ read my}}$ [prns.cc](https://pronouns.cc/@xeIqua) $\color{#7c2858}{\textsf{and}}$ [color my tree](https://colormytree.me/2026/01M8W3P226XG64VT090AQQQ0J9)
 
-
+$\color{#b65934}{\textsf{if you knew me before december 2026, no you didn't}}$
 
