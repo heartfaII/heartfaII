@@ -1,7 +1,7 @@
 <img src="https://file.garden/axWe3wGuLKobfUeA/grian%20git%202.png" alt="grian" width="390" align="left"></a> 
-$\color{#d7664b}{\textsf{I've}}$ $\color{$\color{#BB5035}{\textsf{earned}}$ $\color{$\color{#b94646}{\textsf{myself}}$
+$\color{#d7664b}{\textsf{I've}}$ $\color{#BB5035}{\textsf{earned}}$ $\color{$\color{#b94646}{\textsf{myself}}$
 
-$\color{#d7664b}{\textsf{a}}$ $\color{#b94646}{\textsf{a}}$
+$\color{#d7664b}{\textsf{a}}$ $\color{#b94646}{\textsf{reputation}}$
 
 $\color{#802b5d}{\textsf{that my bite is much worse}}$
 
