@@ -9,7 +9,7 @@ $\color{#d7664b}{\textsf{my}}$ $\color{#BB5035}{\textsf{bite.}}$
 $\color{#d7664b}{\textsf{but}}$ $\color{#BB5035}{\textsf{I}}$ $\color{#b94646}{\textsf{keep}}$ $\color{#b94646}{\textsf{snapping}}$ $\color{#883030}{\textsf{at}}$ $\color{#d53246}{\textsf{Goliath's}}$ $\color{#732B2B}{\textsf{hand}}$
 
 $\color{#d7664b}{\textsf{With}}$ $\color{#BB5035}{\textsf{all}}$ $\color{#b94646}{\textsf{of}}$ $\color{#b94646}{\textsf{my}}$ $\color{#883030}{\textsf{tiny}}$ $\color{#732B2B}{\textsf{might.}}$
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 $\color{#d53246}{\textsf{Grian}}$ $\color{#fca164}{\textsf{or}}$ $\color{#533f53}{\textsf{Xelquaㅤㅤㅤㅤㅤ}}$ $\color{#d53246}{\textsf{he}}$ $\color{#533f53}{\textsf{him}}$ $\color{#d53246}{\textsf{დ
 }}$
 
