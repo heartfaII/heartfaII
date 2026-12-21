@@ -16,6 +16,6 @@ $\color{#d53246}{\textsf{Grian}}$ $\color{#fca164}{\textsf{or}}$ $\color{#533f53
 $\color{#d53246}{\textsf{17 y.o}}$ $\color{#fca164}{\textsf{mentally illㅤㅤㅤ}}$ $\color{#533f53}{\textsf{𖹭ㅤㅤㅤㅤㅤ}}$
 $\color{#d53246}{\textsf{DID system}}$
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[ata](https://xelqua.atabook.org/)
-$\color{#d53246}{\textsf{➹}}$ [prns.cc](https://pronouns.cc/@xeIqua)
+$\color{#d53246}{\textsf{➹}}$ [prns.cc](https://pronouns.cc/@xeIqua)ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 
 $\color{#d53246}{\textsf{─ ⊹ ⊱꒰☆꒱⊰ ⊹ ─}}$ $\color{#d53246}{\textsf{　◌　 ̟　♪　˖　　˙　ᶻ　　 ̟　　﹢　˙   ̟}}$
