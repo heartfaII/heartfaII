@@ -1,17 +1,21 @@
 <img src="https://file.garden/axWe3wGuLKobfUeA/grian%20git%202.png" alt="grian" width="390" align="left"></a> 
-$\color{#d7664b}{\textsf{I've}}$ $\color{#BB5035}{\textsf{earned}}$ $\color{$\color{#b94646}{\textsf{myself}}$
+$\color{#d7664b}{\textsf{I've}}$ $\color{#BB5035}{\textsf{earned}}$ $\color{#b94646}{\textsf{myself}}$
+$\color{#A03737}{\textsf{a}}$ $\color{#883030}{\textsf{reputation.}}$
 
-$\color{#d7664b}{\textsf{a}}$ $\color{#b94646}{\textsf{reputation}}$
+$\color{#d7664b}{\textsf{that}}$ $\color{#BB5035}{\textsf{my}}$ $\color{#b94646}{\textsf{bite}}$ $\color{#b94646}{\textsf{is}}$ $\color{#883030}{\textsf{much}}$ $\color{#d53246}{\textsf{worse}}$ $\color{#732B2B}{\textsf{than}}$
 
-$\color{#802b5d}{\textsf{that my bite is much worse}}$
+$\color{#d7664b}{\textsf{my}}$ $\color{#BB5035}{\textsf{bite.}}$
 
-$\color{#782760}{\textsf{With all of my tiny might ゛}}$
+$\color{#d7664b}{\textsf{but}}$ $\color{#BB5035}{\textsf{I}}$ $\color{#b94646}{\textsf{keep}}$ $\color{#b94646}{\textsf{snapping}}$ $\color{#883030}{\textsf{at}}$ $\color{#d53246}{\textsf{Goliath's}}$ $\color{#732B2B}{\textsf{hand}}$
 
-$\color{#d59a2f}{\textsf{. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.}}$
+$\color{#d7664b}{\textsf{With}}$ $\color{#BB5035}{\textsf{all}}$ $\color{#b94646}{\textsf{of}}$ $\color{#b94646}{\textsf{my}}$ $\color{#883030}{\textsf{tiny}}$ $\color{#732B2B}{\textsf{might.}}$
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+$\color{#d53246}{\textsf{Grian}}$ $\color{#fca164}{\textsf{or}}$ $\color{#533f53}{\textsf{Xelquaㅤㅤㅤㅤㅤ}}$ $\color{#d53246}{\textsf{he}}$ $\color{#533f53}{\textsf{him}}$ $\color{#d53246}{\textsf{დ
+}}$
 
-$\color{#d59a2f}{\textsf{Xelqua 𓏵 Grian ⋮}}$ $\color{#ad3b41}{\textsf{17 y.o}}$ $\color{#b65934}{\textsf{DID sys}}$ 
+$\color{#d53246}{\textsf{17 y.o}}$ $\color{#fca164}{\textsf{mentally illㅤㅤㅤ}}$ $\color{#533f53}{\textsf{𖹭ㅤㅤㅤㅤㅤ}}$
+$\color{#d53246}{\textsf{DID system}}$
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[ata](https://xelqua.atabook.org/)
+$\color{#d53246}{\textsf{➹}}$ [prns.cc](https://pronouns.cc/@xeIqua)
 
-$\color{#7c2858}{\textsf{ⓘ read my}}$ [prns.cc](https://pronouns.cc/@xeIqua) $\color{#7c2858}{\textsf{and}}$ [color my tree](https://colormytree.me/2026/01M8W3P226XG64VT090AQQQ0J9)
-
-$\color{#b65934}{\textsf{if you knew me before december 2026, no you didn't}}$
-
+$\color{#d53246}{\textsf{─ ⊹ ⊱꒰☆꒱⊰ ⊹ ─}}$ $\color{#d53246}{\textsf{　◌　 ̟　♪　˖　　˙　ᶻ　　 ̟　　﹢　˙   ̟}}$
