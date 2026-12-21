@@ -1,9 +1,9 @@
-<img src="https://file.garden/axWe3wGuLKobfUeA/chibi%20grian%201.png" alt="grian chibi" width="390" align="left"></a> 
-$\color{#c07332}{\textsf{゛I've earned a reputation}}$
+<img src="https://file.garden/axWe3wGuLKobfUeA/grian%20git%202.png" alt="grian" width="390" align="left"></a> 
+$\color{#d7664b}{\textsf{I've}}$ $\color{$\color{#BB5035}{\textsf{earned}}$ $\color{$\color{#b94646}{\textsf{myself}}$
 
-$\color{#ad3b41}{\textsf{That my bark is much worse than my bite.}}$
+$\color{#d7664b}{\textsf{a}}$ $\color{#b94646}{\textsf{a}}$
 
-$\color{#802b5d}{\textsf{But I keep snapping at Goliath's hands}}$
+$\color{#802b5d}{\textsf{that my bite is much worse}}$
 
 $\color{#782760}{\textsf{With all of my tiny might ゛}}$
 
