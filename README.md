@@ -20,8 +20,11 @@ $\color{#d53246}{\textsf{DID system}}$
 $\color{#d53246}{\textsf{ㅤ⊹ ࣪ ˖}}$ㅤㅤㅤ[ata](https://xelqua.atabook.org/)
 $\color{#d53246}{\textsf{➹}}$ [prns.cc](https://pronouns.cc/@xeIqua)ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 
-$\color{#978796}{\textsf{Take}}$ $\color{#8A7588}{\textsf{me}}$ $\color{#695968}{\textsf{to}}$ $\color{#50444F}{\textsf{war}}$
-
+$\color{#978796}{\textsf{Take}}$ $\color{#8A7588}{\textsf{me}}$ $\color{#695968}{\textsf{to}}$ $\color{#50444F}{\textsf{war.ㅤㅤㅤㅤㅤ}}$
 $\color{#978796}{\textsf{Honey,}}$ $\color{#8A7588}{\textsf{I}}$ $\color{#695968}{\textsf{dare}}$ $\color{#50444F}{\textsf{you.}}$
+
+$\color{#978796}{\textsf{ㅤㅤㅤㅤI'll be}}$ $\color{#8A7588}{\textsf{the}}$ $\color{#695968}{\textsf{sweetest}}$ $\color{#50444F}{\textsf{thing}}$
+
+$\color{#978796}{\textsf{ㅤㅤㅤㅤㅤㅤto}}$ $\color{#8A7588}{\textsf{ever}}$ $\color{#695968}{\textsf{scare}}$ $\color{#50444F}{\textsf{you.}}$
 
 $\color{#d53246}{\textsf{─ ⊹ ⊱꒰☆꒱⊰ ⊹ ─}}$ $\color{#d53246}{\textsf{　◌　 ̟　♪　˖　　˙　ᶻ　　 ̟　　﹢　˙   ̟}}$
