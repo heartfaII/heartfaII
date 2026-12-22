@@ -16,7 +16,7 @@ $\color{#d53246}{\textsf{Grian}}$ $\color{#fca164}{\textsf{or}}$ $\color{#533f53
 $\color{#d53246}{\textsf{17 y.o}}$ $\color{#fca164}{\textsf{mentally illㅤㅤㅤ}}$ $\color{#533f53}{\textsf{𖹭ㅤㅤㅤㅤㅤ}}$
 $\color{#d53246}{\textsf{DID system}}$
 
-$\color{#d53246}{\textsf{queerplatonic}}$ $\color{#533f53}{\textsf{𖹭ㅤㅤㅤㅤㅤ}}$ $\color{#fca164}{\textsf{achilleanㅤㅤㅤ}}$
+$\color{#d53246}{\textsf{queerplatonic}}$ $\color{#533f53}{\textsf{ㅤㅤㅤㅤㅤㅤ𖹭ㅤㅤㅤㅤㅤ}}$ $\color{#fca164}{\textsf{achilleanㅤㅤㅤ}}$
 
 
 $\color{#d53246}{\textsf{ㅤ⊹ ࣪ ˖}}$ㅤㅤㅤ[ata](https://xelqua.atabook.org/)
