@@ -27,4 +27,4 @@ $\color{#978796}{\textsf{ㅤㅤㅤㅤI'll be}}$ $\color{#8A7588}{\textsf{the}}$ 
 
 $\color{#978796}{\textsf{ㅤㅤㅤㅤㅤㅤto}}$ $\color{#8A7588}{\textsf{ever}}$ $\color{#695968}{\textsf{scare}}$ $\color{#50444F}{\textsf{you.}}$
 
-$\color{#DA495A}{\textsf{─ ⊹ ⊱}}$//space//$\color{#d53246}{\textsf{꒰☆꒱⊰ ⊹ ─}}$ $\color{#d53246}{\textsf{　◌　 ̟　♪　˖　　˙　ᶻ　　 ̟　　﹢　˙   ̟}}$
+$\color{#DA495A}{\textsf{─ ⊹ ⊱}}$$\color{#d53246}{\textsf{꒰☆꒱⊰ ⊹ ─}}$ $\color{#d53246}{\textsf{　◌　 ̟　♪　˖　　˙　ᶻ　　 ̟　　﹢　˙   ̟}}$
